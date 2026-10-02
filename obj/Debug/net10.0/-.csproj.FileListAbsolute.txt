@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\folder #\-\bin\Debug\net10.0\-.exe
+C:\Users\User\Desktop\folder #\-\bin\Debug\net10.0\-.deps.json
+C:\Users\User\Desktop\folder #\-\bin\Debug\net10.0\-.runtimeconfig.json
+C:\Users\User\Desktop\folder #\-\bin\Debug\net10.0\-.dll
+C:\Users\User\Desktop\folder #\-\bin\Debug\net10.0\-.pdb
+C:\Users\User\Desktop\folder #\-\obj\Debug\net10.0\-.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\folder #\-\obj\Debug\net10.0\-.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\folder #\-\obj\Debug\net10.0\-.AssemblyInfo.cs
+C:\Users\User\Desktop\folder #\-\obj\Debug\net10.0\-.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\folder #\-\obj\Debug\net10.0\-.dll
+C:\Users\User\Desktop\folder #\-\obj\Debug\net10.0\refint\-.dll
+C:\Users\User\Desktop\folder #\-\obj\Debug\net10.0\-.pdb
+C:\Users\User\Desktop\folder #\-\obj\Debug\net10.0\-.genruntimeconfig.cache
+C:\Users\User\Desktop\folder #\-\obj\Debug\net10.0\ref\-.dll
