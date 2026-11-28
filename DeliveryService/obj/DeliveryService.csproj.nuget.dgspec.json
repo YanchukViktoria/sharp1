@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\Users\\User\\Desktop\\folder #\\-\\module\\DeliveryService\\DeliveryService.csproj": {}
+    "C:\\Users\\User\\Desktop\\folder #\\sh\\module\\DeliveryService\\DeliveryService.csproj": {}
   },
   "projects": {
-    "c:\\Users\\User\\Desktop\\folder #\\-\\module\\DeliveryService\\DeliveryService.csproj": {
+    "C:\\Users\\User\\Desktop\\folder #\\sh\\module\\DeliveryService\\DeliveryService.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\Users\\User\\Desktop\\folder #\\-\\module\\DeliveryService\\DeliveryService.csproj",
+        "projectUniqueName": "C:\\Users\\User\\Desktop\\folder #\\sh\\module\\DeliveryService\\DeliveryService.csproj",
         "projectName": "DeliveryService",
-        "projectPath": "c:\\Users\\User\\Desktop\\folder #\\-\\module\\DeliveryService\\DeliveryService.csproj",
+        "projectPath": "C:\\Users\\User\\Desktop\\folder #\\sh\\module\\DeliveryService\\DeliveryService.csproj",
         "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "c:\\Users\\User\\Desktop\\folder #\\-\\module\\DeliveryService\\obj\\",
+        "outputPath": "C:\\Users\\User\\Desktop\\folder #\\sh\\module\\DeliveryService\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config"
